@@ -1,0 +1,42 @@
+[
+ {
+  "title": "[SAMPLE] A made-up study of morning coffee and reading habits",
+  "abstract": "This is placeholder text, not a real paper. It exists only so you can see how Abstractme looks before you import your real papers file. Replace it with the file made by the build script.",
+  "authors": [
+   "Sample Author"
+  ],
+  "journal": "Sample Journal",
+  "year": "2025",
+  "doi": ""
+ },
+ {
+  "title": "[SAMPLE] An invented trial about hydration and attention",
+  "abstract": "This is placeholder text, not a real paper. It lets you test keywords such as hydration or attention. Import your real papers file in settings and these samples disappear.",
+  "authors": [
+   "Sample Author"
+  ],
+  "journal": "Sample Journal",
+  "year": "2025",
+  "doi": ""
+ },
+ {
+  "title": "[SAMPLE] A fictional review of sleep and memory in students",
+  "abstract": "This is placeholder text, not a real paper. Use it to check the Another button, the heart, and the daily time setting. Nothing here comes from any journal or university.",
+  "authors": [
+   "Sample Author"
+  ],
+  "journal": "Sample Journal",
+  "year": "2025",
+  "doi": ""
+ },
+ {
+  "title": "[SAMPLE] An imaginary survey of statistics teaching methods",
+  "abstract": "This is placeholder text, not a real paper. Abstractme will show real abstracts only after you import a papers file; these four sample entries are for testing the layout.",
+  "authors": [
+   "Sample Author"
+  ],
+  "journal": "Sample Journal",
+  "year": "2025",
+  "doi": ""
+ }
+]

@@ -1,0 +1,23 @@
+:root{--bg:#F8FAFE;--card:#FFFFFF;--bd:#D3DCEE;--tx:#17223A;--sub:#5A6A86;--ac:#1E3A6E;--abg:#E3EAF7}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1624;--card:#162036;--bd:#2B3A58;--tx:#E8EEFA;--sub:#9FB0CE;--ac:#8FB0EE;--abg:#1E2D4A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+body.popup{width:420px;padding:16px}body.options{max-width:640px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:20px;margin:0 0 16px}h2{font-size:15px;margin:0 0 10px}.sub{color:var(--sub);font-size:12px}
+.section{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px}
+.field{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0}
+input[type=number],input[type=time],textarea,input[type=file]{border:1px solid var(--bd);border-radius:8px;padding:6px 8px;background:transparent;color:inherit;font:inherit}
+textarea{width:100%;min-height:80px}
+button{font:inherit;cursor:pointer;min-height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--bd);background:transparent;color:inherit}
+button.primary{background:var(--ac);border-color:var(--ac);color:#fff}@media (prefers-color-scheme:dark){button.primary{color:#0B1220}}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.days{display:flex;gap:6px;flex-wrap:wrap}.days label{display:flex;align-items:center;gap:4px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.card .kick{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-weight:700;margin:0 0 4px}
+.card .t{font-family:Georgia,serif;font-size:17px;font-weight:700;line-height:1.4;margin:0}
+.card .m{color:var(--sub);font-size:12px;margin:4px 0 0}
+.card .a{margin:10px 0 0;max-height:190px;overflow-y:auto}
+.row{display:flex;gap:8px;margin-top:12px}.row button{flex:1}.row .heart{flex:none;width:44px;padding:0;font-size:18px}.row .heart.on{color:#C4505F;border-color:#C4505F}
+.favrow{padding:10px 0;border-top:1px solid var(--bd)}.favrow:first-of-type{border-top:0}
+.status{margin-top:8px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ac);color:#fff;padding:8px 16px;border-radius:20px;opacity:0;transition:opacity .3s}.toast.show{opacity:1}
+.privacy{color:var(--sub);font-size:12px}
